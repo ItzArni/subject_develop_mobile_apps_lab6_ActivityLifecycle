@@ -1,0 +1,21 @@
+--------- beginning of main
+12-11 15:50:54.687 D/ActivityLifecycle( 5801): 23e3f0c: onCreate
+12-11 15:50:54.709 D/ActivityLifecycle( 5801): 23e3f0c: onStart
+12-11 15:50:54.715 D/ActivityLifecycle( 5801): 23e3f0c: onResume
+12-11 15:50:58.137 D/ActivityLifecycle( 5801): 23e3f0c: onPause
+12-11 15:50:58.740 D/ActivityLifecycle( 5801): 23e3f0c: onStop
+12-11 15:50:59.169 D/ActivityLifecycle( 5801): 23e3f0c: onRestart
+12-11 15:50:59.169 D/ActivityLifecycle( 5801): 23e3f0c: onStart
+12-11 15:50:59.169 D/ActivityLifecycle( 5801): 23e3f0c: onResume
+12-11 15:51:00.657 D/ActivityLifecycle( 5801): 23e3f0c: onPause
+12-11 15:51:00.677 D/ActivityLifecycle( 5801): 23e3f0c: onStop
+12-11 15:51:00.690 D/ActivityLifecycle( 5801): 23e3f0c: onDestroy changingConfiguration=true
+12-11 15:51:00.701 D/ActivityLifecycle( 5801): 2e4bb74: onCreate
+12-11 15:51:00.702 D/ActivityLifecycle( 5801): 2e4bb74: onStart
+12-11 15:51:00.703 D/ActivityLifecycle( 5801): 2e4bb74: onResume
+12-11 15:51:01.641 D/ActivityLifecycle( 5801): 2e4bb74: onPause
+12-11 15:51:01.645 D/ActivityLifecycle( 5801): 2e4bb74: onStop
+12-11 15:51:01.657 D/ActivityLifecycle( 5801): 2e4bb74: onDestroy changingConfiguration=true
+12-11 15:51:01.675 D/ActivityLifecycle( 5801): 287d438: onCreate
+12-11 15:51:01.675 D/ActivityLifecycle( 5801): 287d438: onStart
+12-11 15:51:01.676 D/ActivityLifecycle( 5801): 287d438: onResume

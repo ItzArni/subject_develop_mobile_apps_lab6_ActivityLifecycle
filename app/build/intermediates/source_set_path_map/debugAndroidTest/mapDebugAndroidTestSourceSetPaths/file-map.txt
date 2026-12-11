@@ -1,0 +1,37 @@
+ru.kemsu.mobile.lab6.lifecycle.test.app-activity-compose-1.8.2-0 /Users/genri/.gradle/caches/8.10/transforms/02ac5a8f702f47662d7ca5f8030b2382/transformed/activity-compose-1.8.2/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-runtime-compose-release-1 /Users/genri/.gradle/caches/8.10/transforms/051cd720c204982495bec7b51fbd5809/transformed/lifecycle-runtime-compose-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-annotation-experimental-1.4.1-2 /Users/genri/.gradle/caches/8.10/transforms/05f5cee0e20b79344169a4ae327fdbd2/transformed/annotation-experimental-1.4.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-viewmodel-release-3 /Users/genri/.gradle/caches/8.10/transforms/0bf0478bafd3ad8d5611ae7df7e11815/transformed/lifecycle-viewmodel-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-core-ktx-1.13.1-4 /Users/genri/.gradle/caches/8.10/transforms/10bd9c4f1f32e2c7c7c5bed0b42e6066/transformed/core-ktx-1.13.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-release-5 /Users/genri/.gradle/caches/8.10/transforms/19307ca26d2f5efade69572f13a92754/transformed/ui-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-customview-poolingcontainer-1.0.0-6 /Users/genri/.gradle/caches/8.10/transforms/2982dafb95a67c9261215099814e2d48/transformed/customview-poolingcontainer-1.0.0/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-test-release-7 /Users/genri/.gradle/caches/8.10/transforms/2e1d665b337b38bb101788ff3019d8b8/transformed/ui-test-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-text-release-8 /Users/genri/.gradle/caches/8.10/transforms/3ab8321cdc539943cf781b7615fddc9c/transformed/ui-text-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-core-1.13.1-9 /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-core-runtime-2.2.0-10 /Users/genri/.gradle/caches/8.10/transforms/61959e75e46c783d1523b0ca6ce9ca9b/transformed/core-runtime-2.2.0/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-runtime-release-11 /Users/genri/.gradle/caches/8.10/transforms/6c090e7ca6c292b305525ae8d0cc0719/transformed/lifecycle-runtime-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-activity-1.8.2-12 /Users/genri/.gradle/caches/8.10/transforms/78361d181ddb743f343efe7091f886da/transformed/activity-1.8.2/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-core-1.7.0-13 /Users/genri/.gradle/caches/8.10/transforms/88b13ed269b05ddf06c8a8a64b1b5ae8/transformed/core-1.7.0/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-viewmodel-savedstate-2.8.7-14 /Users/genri/.gradle/caches/8.10/transforms/8e43fbf2d63ffe553fd971aab018d2f9/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-livedata-core-2.8.7-15 /Users/genri/.gradle/caches/8.10/transforms/9417643af382c71d7aa229f7976ca7a1/transformed/lifecycle-livedata-core-2.8.7/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-runtime-release-16 /Users/genri/.gradle/caches/8.10/transforms/a156fe3239b5a5f2bbe862a61be9abc1/transformed/runtime-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-profileinstaller-1.3.1-17 /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-process-2.8.7-18 /Users/genri/.gradle/caches/8.10/transforms/a9c837848d8b96831b931a638a5e2107/transformed/lifecycle-process-2.8.7/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-geometry-release-19 /Users/genri/.gradle/caches/8.10/transforms/b1e51f9bac94400ceaa41dd59a65e21f/transformed/ui-geometry-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-startup-runtime-1.1.1-20 /Users/genri/.gradle/caches/8.10/transforms/b42054670f423bfbe779f4a379e64bb5/transformed/startup-runtime-1.1.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-graphics-path-1.0.1-21 /Users/genri/.gradle/caches/8.10/transforms/b997b27d811963e34a7a363790bdc8fe/transformed/graphics-path-1.0.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-test-junit4-release-22 /Users/genri/.gradle/caches/8.10/transforms/bd3f2457fadb3f242129dc061215860f/transformed/ui-test-junit4-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-savedstate-ktx-1.2.1-23 /Users/genri/.gradle/caches/8.10/transforms/bde5db6e814a3ce9f7d7b5ba9ebf31ca/transformed/savedstate-ktx-1.2.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-util-release-24 /Users/genri/.gradle/caches/8.10/transforms/cbfdec63e0dc682494b368e11afdf5f9/transformed/ui-util-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-activity-ktx-1.8.2-25 /Users/genri/.gradle/caches/8.10/transforms/ccfee0228897bed55de99fcfa3aabd08/transformed/activity-ktx-1.8.2/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-runtime-saveable-release-26 /Users/genri/.gradle/caches/8.10/transforms/cea8ed956c5f37931ea9380cf686575b/transformed/runtime-saveable-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-unit-release-27 /Users/genri/.gradle/caches/8.10/transforms/d02e14be61e0876db5d70c43ad8ed467/transformed/ui-unit-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-runtime-ktx-release-28 /Users/genri/.gradle/caches/8.10/transforms/d1c4a3e3cfe8e0f54f7555db7449842a/transformed/lifecycle-runtime-ktx-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-ui-graphics-release-29 /Users/genri/.gradle/caches/8.10/transforms/d48a620fe4083a497098f79bd0317ff4/transformed/ui-graphics-release/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-emoji2-1.3.0-30 /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-lifecycle-viewmodel-ktx-2.8.7-31 /Users/genri/.gradle/caches/8.10/transforms/deac84d85cdef1c0e00fbf2117999b9f/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-savedstate-1.2.1-32 /Users/genri/.gradle/caches/8.10/transforms/e30caa3f3d85ab5824dc23011ab3e429/transformed/savedstate-1.2.1/res
+ru.kemsu.mobile.lab6.lifecycle.test.app-androidTest-33 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab6_activity_lifecycle/app/build/generated/res/resValues/androidTest/debug
+ru.kemsu.mobile.lab6.lifecycle.test.app-mergeDebugAndroidTestResources-34 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab6_activity_lifecycle/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+ru.kemsu.mobile.lab6.lifecycle.test.app-mergeDebugAndroidTestResources-35 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab6_activity_lifecycle/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+ru.kemsu.mobile.lab6.lifecycle.test.app-debugAndroidTest-36 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab6_activity_lifecycle/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
